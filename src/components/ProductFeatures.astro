@@ -1,0 +1,96 @@
+---
+import { imagePath } from '../lib/images.js';
+---
+
+<section class="features-section" id="features">
+  <div class="container">
+    <!-- Switch between the 3 Real Products right inside the Reference Diagram -->
+    <div class="product-switcher" role="tablist" aria-label="Select product benefits">
+      <button type="button" class="product-tab is-active" role="tab" aria-selected="true" data-tab="chokhmah">
+        Chokhmah Green Coffee
+      </button>
+      <button type="button" class="product-tab" role="tab" aria-selected="false" data-tab="hari">
+        Hari Capsules
+      </button>
+      <button type="button" class="product-tab" role="tab" aria-selected="false" data-tab="seaweez">
+        Dr. Seaweeds
+      </button>
+    </div>
+
+    <div class="benefit-diagram" id="benefitDiagram" aria-live="polite">
+      <!-- Left 2 Borderless Feature Nodes + Gold Dashed Connectors -->
+      <div class="benefit-col benefit-col--left">
+        <article class="benefit-node benefit-node--top">
+          <div class="benefit-node__icon" id="featIcon0" aria-hidden="true"></div>
+          <h3 class="benefit-node__title" id="featTitle0">Zero-Jitter Herbal Coffee</h3>
+          <p class="benefit-node__text" id="featDesc0">
+            Caffeine-free 12-in-1 botanical blend crafted for adults 35–70+ to enjoy rich daily
+            coffee warmth without palpitations.
+          </p>
+        </article>
+
+        <article class="benefit-node benefit-node--bottom">
+          <div class="benefit-node__icon" id="featIcon1" aria-hidden="true"></div>
+          <h3 class="benefit-node__title" id="featTitle1">12-in-1 Superfoods</h3>
+          <p class="benefit-node__text" id="featDesc1">
+            Infused with Green Coffee Bean, Buah Merah, Spirulina, Barley, Wheatgrass,
+            Chlorella, Mangosteen, Agaricus, and Garcinia.
+          </p>
+        </article>
+      </div>
+
+      <!-- Center Floating Transparent Product Cutout (Zero Box/Frame!) -->
+      <div class="benefit-center">
+        <div class="benefit-center__stage">
+          <div class="benefit-center__glow" aria-hidden="true"></div>
+          <img
+            src={imagePath("chokhmah-cutout.png")}
+            alt="Chokhmah Green Coffee 12 in 1 Plus One Herbal Drink Mix"
+            class="benefit-center__img"
+            id="featCenterImg"
+          />
+        </div>
+
+        <div class="benefit-center__caption">
+          <h3 class="benefit-center__name" id="featProductName">Chokhmah Green Coffee</h3>
+          <p class="benefit-center__spec" id="featSpec">
+            Net Wt. 210g · 10 Sachets × 21g · People’s Choice Philippines Awardee
+          </p>
+          <p class="benefit-center__disclaimer">No Approved Therapeutic Claims</p>
+          <div class="benefit-center__actions">
+            <button
+              type="button"
+              class="btn-pill btn-pill--gold"
+              id="featOrderBtn"
+              data-open-order="chokhmah"
+            >
+              Order Chokhmah Coffee
+            </button>
+            <a href="#drugstores" class="btn-pill btn-pill--outline">Drugstore Reseller</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right 2 Borderless Feature Nodes + Gold Dashed Connectors -->
+      <div class="benefit-col benefit-col--right">
+        <article class="benefit-node benefit-node--top">
+          <div class="benefit-node__icon" id="featIcon2" aria-hidden="true"></div>
+          <h3 class="benefit-node__title" id="featTitle2">Naturally Sweetened</h3>
+          <p class="benefit-node__text" id="featDesc2">
+            Sweetened gently with Stevia Rebaudiana to support everyday digestion, daily energy,
+            and balanced mature wellness.
+          </p>
+        </article>
+
+        <article class="benefit-node benefit-node--bottom">
+          <div class="benefit-node__icon" id="featIcon3" aria-hidden="true"></div>
+          <h3 class="benefit-node__title" id="featTitle3">Hot or Iced in Seconds</h3>
+          <p class="benefit-node__text" id="featDesc3">
+            Dissolve 1–2 sachets in 180ml water and enjoy hot or chilled—loved by families and
+            stocked by partner drugstores nationwide.
+          </p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>

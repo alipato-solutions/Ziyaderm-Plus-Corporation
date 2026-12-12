@@ -1,0 +1,32 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import HomeHero from '../components/HomeHero.astro';
+import ProductFeatures from '../components/ProductFeatures.astro';
+import ProductCatalog from '../components/ProductCatalog.astro';
+import DrugstoreCoverage from '../components/DrugstoreCoverage.astro';
+import DrugstoreResellers from '../components/DrugstoreResellers.astro';
+import CompanyAbout from '../components/CompanyAbout.astro';
+import FrequentlyAskedQuestions from '../components/FrequentlyAskedQuestions.astro';
+import SiteContact from '../components/SiteContact.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import InquiryDialogs from '../components/InquiryDialogs.astro';
+---
+
+<SiteLayout>
+  <SiteHeader />
+  <main>
+    <HomeHero />
+    <ProductFeatures />
+    <ProductCatalog />
+    <DrugstoreCoverage />
+    <DrugstoreResellers />
+    <CompanyAbout />
+    <FrequentlyAskedQuestions />
+    <SiteContact />
+  </main>
+  <SiteFooter />
+  <InquiryDialogs />
+</SiteLayout>
+
+<script src="../scripts/site.js"></script>

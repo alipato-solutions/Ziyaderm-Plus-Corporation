@@ -1,0 +1,96 @@
+---
+import { imagePath } from '../lib/images.js';
+---
+
+<section class="hero" id="home">
+  <div class="hero__ambient-leaves" aria-hidden="true">
+    <svg class="blur-leaf blur-leaf--1" viewBox="0 0 100 60" fill="none">
+      <path d="M6 48C22 10 66 4 94 16C76 46 38 56 6 48Z" fill="#2B73CA" />
+    </svg>
+    <svg class="blur-leaf blur-leaf--2" viewBox="0 0 100 60" fill="none">
+      <path d="M6 48C22 10 66 4 94 16C76 46 38 56 6 48Z" fill="#46995C" />
+    </svg>
+    <svg class="blur-leaf blur-leaf--3" viewBox="0 0 100 60" fill="none">
+      <path d="M6 48C22 10 66 4 94 16C76 46 38 56 6 48Z" fill="#46995C" />
+    </svg>
+    <svg class="blur-leaf blur-leaf--4" viewBox="0 0 100 60" fill="none">
+      <path d="M6 48C22 10 66 4 94 16C76 46 38 56 6 48Z" fill="#D99520" />
+    </svg>
+    <svg class="blur-leaf blur-leaf--5" viewBox="0 0 100 60" fill="none">
+      <path d="M6 48C22 10 66 4 94 16C76 46 38 56 6 48Z" fill="#2B73CA" />
+    </svg>
+  </div>
+
+  <div class="container hero__content">
+    <!-- Floating Cutout Product Stage (Zero Box/Frame — Exact MuscleUp Style!) -->
+    <div class="hero__stage">
+      <div class="hero__rings" aria-hidden="true"></div>
+      <div class="hero__orb" aria-hidden="true"></div>
+
+      <img
+        src={imagePath("botanicals-left.png")}
+        alt=""
+        aria-hidden="true"
+        class="hero__botanical hero__botanical--left"
+      />
+      <img
+        src={imagePath("botanicals-right.png")}
+        alt=""
+        aria-hidden="true"
+        class="hero__botanical hero__botanical--right"
+      />
+
+      <div class="hero__products-float">
+        <img
+          src={imagePath("chokhmah-cutout.png")}
+          alt="Chokhmah Green Coffee 12 in 1 Plus One Herbal Drink Mix box and sachets"
+          class="hero-cutout hero-cutout--chokhmah"
+        />
+        <img
+          src={imagePath("hari-cutout.png")}
+          alt="Hari Capsules 500mg Dietary Supplement for Men box and 2-capsule blister folder"
+          class="hero-cutout hero-cutout--hari"
+        />
+        <img
+          src={imagePath("dr-seaweeds-box.webp")}
+          alt="Dr. Seaweeds Chlorella + Spirulina capsule box"
+          class="hero-cutout hero-cutout--seaweez"
+        />
+      </div>
+    </div>
+
+    <p class="hero__eyebrow">Daily Natural Wellness With Ziyaderm Plus Corporation</p>
+    <h1 class="hero__title">
+      Three Natural Formulas For <span>Lasting Vitality</span>
+    </h1>
+  </div>
+
+  <!-- Exact Curved Dashed Arch Divider -->
+  <div class="hero__curve-wrap" aria-hidden="true">
+    <svg class="hero__curve-svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
+      <path d="M0,10 Q720,90 1440,10 L1440,80 L0,80 Z" fill="#FDFBF2" />
+      <path
+        d="M0,10 Q720,90 1440,10"
+        fill="none"
+        stroke="#1B5AA6"
+        stroke-opacity="0.34"
+        stroke-width="2"
+        stroke-dasharray="6 6"
+      />
+    </svg>
+  </div>
+
+  <!-- Exact Centered Overlapping SHOP NOW Pill CTA -->
+  <div class="hero__cta-float">
+    <button type="button" class="btn-shop-now" data-open-order="all">
+      <span>SHOP NOW</span>
+      <span class="btn-shop-now__icon" aria-hidden="true">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+      </span>
+    </button>
+  </div>
+</section>

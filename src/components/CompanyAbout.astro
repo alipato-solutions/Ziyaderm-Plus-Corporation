@@ -1,0 +1,28 @@
+---
+import { imagePath } from '../lib/images.js';
+---
+
+<section class="section about-section" id="about" aria-labelledby="about-title">
+  <div class="container about-grid">
+    <div class="about-emblem" aria-hidden="true">
+      <img class="about-emblem__leaf" src={imagePath("botanicals-left.png")} alt="" loading="lazy" />
+      <img class="about-emblem__logo" src={imagePath("ziyaderm-logo-cutout.png")} alt="" loading="lazy" />
+    </div>
+
+    <div class="about-copy">
+      <h2 class="section-header__title" id="about-title">About Ziyaderm Plus</h2>
+      <p class="section-lead">We’re based in Calamba, Laguna. We supply herbal supplements and drink mixes directly to customers and through partner drugstores across the Philippines.</p>
+
+      <div class="about-principles">
+        <div>
+          <h3>Our vision</h3>
+          <p>Make botanical wellness products easier to find in communities across the Philippines.</p>
+        </div>
+        <div>
+          <h3>Our mission</h3>
+          <p>Give customers clear product information and help local drugstores keep their shelves stocked.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

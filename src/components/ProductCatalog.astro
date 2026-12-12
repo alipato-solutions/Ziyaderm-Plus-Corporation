@@ -1,0 +1,91 @@
+---
+import { imagePath } from '../lib/images.js';
+
+const products = [
+  {
+    "id": "hari-capsules",
+    "key": "hari",
+    "name": "Hari Capsules",
+    "kind": "Dietary supplement for men",
+    "pack": "500 mg · 20 capsules",
+    "description": "Maca, tongkat ali, ginseng and hawthorn. Each box contains ten two-capsule packs.",
+    "image": "hari-cutout.png",
+    "alt": "Hari Capsules box and two-capsule pack",
+    "preview": "hari-box.jpg"
+  },
+  {
+    "id": "dr-seaweeds",
+    "key": "seaweez",
+    "name": "Dr. Seaweeds",
+    "kind": "Chlorella + Spirulina",
+    "pack": "400 mg · 30 capsules",
+    "description": "Herbal dietary supplement from Ziya Herb’s Collection.",
+    "image": "dr-seaweeds-box.webp",
+    "alt": "Dr. Seaweeds Chlorella + Spirulina capsule box",
+    "preview": "dr-seaweeds-box.webp"
+  },
+  {
+    "id": "chokhmah-green-coffee",
+    "key": "chokhmah",
+    "name": "Chokhmah Green Coffee",
+    "kind": "12-in-1 Plus One herbal drink mix",
+    "pack": "10 sachets × 21 g · 210 g",
+    "description": "A caffeine-free herbal coffee mix sweetened with stevia. Serve it hot or over ice.",
+    "image": "chokhmah-cutout.png",
+    "alt": "Chokhmah Green Coffee box and sachets",
+    "preview": "chokhmah-box.jpg"
+  }
+];
+---
+
+<section class="section catalog-section" id="products" aria-labelledby="products-title">
+  <div class="container">
+    <header class="section-header">
+      <h2 class="section-header__title" id="products-title">Our products</h2>
+    </header>
+
+    <div class="catalog-grid">
+      {products.map((product) => (
+        <article class="catalog-product" id={product.id}>
+          <button
+            type="button"
+            class="catalog-product__photo"
+            data-lightbox-img={imagePath(product.preview)}
+            data-lightbox-caption={product.name + " · " + product.pack}
+            aria-label={"View packaging for " + product.name}
+          >
+            <img src={imagePath(product.image)} alt={product.alt} loading="lazy" />
+            <span class="catalog-product__zoom">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="10.5" cy="10.5" r="6.5" />
+                <path d="m16 16 5 5M7.5 10.5h6m-3-3v6" />
+              </svg>
+              View pack
+            </span>
+          </button>
+          <div class="catalog-product__details">
+            <span class="catalog-product__kind">{product.kind}</span>
+            <h3>{product.name}</h3>
+            <p class="catalog-product__pack">{product.pack}</p>
+            <p class="catalog-product__description">{product.description}</p>
+            <div class="catalog-product__actions">
+              <button type="button" class="btn-pill btn-pill--gold" data-open-order={product.key} aria-label={"Order " + product.name}>Order</button>
+              <button type="button" class="btn-pill btn-pill--outline" data-reseller-product={product.name} aria-label={"Ask about wholesale for " + product.name}>Wholesale</button>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="catalog-notice">No approved therapeutic claims.</p>
+
+    <div class="catalog-stores">
+      <h3>Official stores</h3>
+      <ul>
+        <li><a href="https://tinyurl.com/ZiyadermPlusPHShopee" target="_blank" rel="noopener noreferrer">Shopee <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://tinyurl.com/ZiyadermPlusPHLazada" target="_blank" rel="noopener noreferrer">Lazada <span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://tinyurl.com/ZiyadermPlusPHTiktok" target="_blank" rel="noopener noreferrer">TikTok Shop <span aria-hidden="true">↗</span></a></li>
+      </ul>
+      <a class="catalog-stores__phone" href="tel:+639927013227">Order by phone <span>0992-701-3227</span></a>
+    </div>
+  </div>
+</section>

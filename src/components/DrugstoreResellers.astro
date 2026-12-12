@@ -1,0 +1,102 @@
+---
+import { imagePath } from '../lib/images.js';
+---
+
+<section class="section reseller-section" id="drugstores" aria-labelledby="reseller-title">
+  <div class="container reseller-layout">
+    <div class="reseller-intro">
+      <h2 class="section-header__title" id="reseller-title">Drugstore <span>resellers</span></h2>
+      <p class="section-lead">Stock Ziyaderm Plus products at your pharmacy. Request our wholesale price list and reseller kit from our team in Calamba, Laguna.</p>
+
+      <div class="reseller-lineup" aria-hidden="true">
+        <img src={imagePath("hari-cutout.png")} alt="" loading="lazy" />
+        <img src={imagePath("chokhmah-cutout.png")} alt="" loading="lazy" />
+        <img src={imagePath("dr-seaweeds-box.webp")} alt="" loading="lazy" />
+      </div>
+
+      <dl class="reseller-options">
+        <div>
+          <dt>Community drugstore</dt>
+          <dd>A mixed starter order for one location.</dd>
+        </div>
+        <div>
+          <dt>Multi-branch pharmacy</dt>
+          <dd>Volume pricing and counter displays for 2–10 branches.</dd>
+        </div>
+        <div>
+          <dt>Regional stockist</dt>
+          <dd>Supply coordination for provincial or regional distribution.</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="reseller-form-card" id="reseller-inquiry">
+      <h3>Request wholesale pricing</h3>
+      <p class="reseller-form-card__sub">We’ll use these details to prepare an email you can send to our team.</p>
+
+      <form id="resellerForm" novalidate>
+        <div class="form-grid">
+          <div class="form-group form-group--full">
+            <label class="form-label" for="pharmacyName">Drugstore or pharmacy name *</label>
+            <input type="text" id="pharmacyName" name="pharmacyName" class="form-input" autocomplete="organization" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="contactPerson">Contact name *</label>
+            <input type="text" id="contactPerson" name="contactPerson" class="form-input" autocomplete="name" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="pharmacyPhone">Mobile or Viber number *</label>
+            <input type="tel" id="pharmacyPhone" name="pharmacyPhone" class="form-input" autocomplete="tel" required />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="pharmacyEmail">Business email</label>
+            <input type="email" id="pharmacyEmail" name="pharmacyEmail" class="form-input" autocomplete="email" />
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="pharmacyLocation">City and province *</label>
+            <input type="text" id="pharmacyLocation" name="pharmacyLocation" class="form-input" required />
+          </div>
+
+          <div class="form-group form-group--full">
+            <label class="form-label" for="resellerTier">Partnership type</label>
+            <select id="resellerTier" name="resellerTier" class="form-select">
+              <option value="Community Drugstore Starter (1 Branch)">Community drugstore (1 branch)</option>
+              <option value="Multi-Branch Pharmacy Partner (2–10 Branches)">Multi-branch pharmacy (2–10 branches)</option>
+              <option value="Provincial / Regional Stockist">Regional stockist</option>
+            </select>
+          </div>
+
+          <fieldset class="form-group form-group--full reseller-products">
+            <legend class="form-label">Products you’d like to stock</legend>
+            <div class="checkbox-row">
+              <label class="checkbox-pill">
+                <input type="checkbox" name="resellerProducts" value="Hari Capsules" checked />
+                Hari Capsules
+              </label>
+              <label class="checkbox-pill">
+                <input type="checkbox" name="resellerProducts" value="Dr. Seaweeds" checked />
+                Dr. Seaweeds
+              </label>
+              <label class="checkbox-pill">
+                <input type="checkbox" name="resellerProducts" value="Chokhmah Green Coffee" checked />
+                Chokhmah Green Coffee
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-group form-group--full">
+            <label class="form-label" for="resellerNotes">Order quantities or questions</label>
+            <textarea id="resellerNotes" name="resellerNotes" rows="2" class="form-textarea"></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-pill btn-pill--gold reseller-submit">Prepare wholesale inquiry</button>
+        <div class="form-feedback" id="resellerFeedback" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>

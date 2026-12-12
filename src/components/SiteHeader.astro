@@ -1,0 +1,58 @@
+---
+import { imagePath } from '../lib/images.js';
+---
+
+<header class="site-header" id="siteHeader">
+  <div class="container site-header__inner">
+    <a href="#home" class="brand-lockup" aria-label="Ziyaderm Plus Corporation Home">
+      <img
+        src={imagePath("ziyaderm-logo-cutout.png")}
+        alt="Ziyaderm Plus Corporation official Z logo"
+        class="brand-lockup__logo"
+      />
+      <span class="brand-lockup__text">
+        <span class="brand-lockup__name">Ziyaderm<span>Plus</span></span>
+        <span class="brand-lockup__sub">Corporation</span>
+      </span>
+    </a>
+
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="#home" class="site-nav__link is-active" aria-current="location">Home</a>
+      <a href="#features" class="site-nav__link">Features</a>
+      <a href="#products" class="site-nav__link">Products</a>
+      <a href="#where-to-buy" class="site-nav__link">Where to Buy</a>
+      <a href="#drugstores" class="site-nav__link">Resellers</a>
+      <a href="#about" class="site-nav__link">About</a>
+      <a href="#contact" class="site-nav__link">Contact</a>
+      <button type="button" class="btn-pill btn-pill--gold site-nav__order" data-open-order="all">Order Now</button>
+    </nav>
+
+    <div class="header-actions">
+      <button
+        type="button"
+        id="textSizeToggle"
+        class="text-size-pill"
+        aria-pressed="false"
+        title="Increase font size for easier reading"
+      >
+        A+
+      </button>
+      <button type="button" class="btn-pill btn-pill--gold" data-open-order="all">
+        Order Now
+      </button>
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobileMenuBtn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>

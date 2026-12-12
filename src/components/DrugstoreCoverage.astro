@@ -1,0 +1,112 @@
+---
+import { imagePath } from '../lib/images.js';
+
+const areas = ['Cavite', 'Laguna', 'Batangas', 'Metro Manila'];
+
+function branchInquiry(area: string) {
+  const subject = encodeURIComponent('Drugstore inquiry - ' + area);
+  const body = encodeURIComponent(
+    'Hello, which partner drugstore in ' + area + " carries your products?\n\nMy city or municipality: \nProduct I'm looking for: "
+  );
+  return 'mailto:ziyadermpluscorp@gmail.com?subject=' + subject + '&body=' + body;
+}
+
+const photos = [
+  {
+    "file": "hari-drugstore-portrait.webp",
+    "caption": "A drugstore owner displaying a box of Hari Capsules.",
+    "alt": "Enlarge photo of a drugstore owner displaying a box of Hari Capsules"
+  },
+  {
+    "file": "hari-drugstore-open-box.webp",
+    "caption": "A drugstore owner showing an open Hari Capsules carton.",
+    "alt": "Enlarge photo of a drugstore owner showing an open Hari Capsules carton"
+  },
+  {
+    "file": "hari-drugstore-display.webp",
+    "caption": "A drugstore owner pointing to a Hari Capsules box at the counter.",
+    "alt": "Enlarge photo of a drugstore owner pointing to a Hari Capsules box at the counter"
+  },
+  {
+    "file": "hari-drugstore-two-boxes.webp",
+    "caption": "A drugstore owner holding two boxes of Hari Capsules.",
+    "alt": "Enlarge photo of a drugstore owner holding two boxes of Hari Capsules"
+  },
+  {
+    "file": "hari-drugstore-stock.webp",
+    "caption": "A drugstore owner holding Hari Capsules in front of stocked shelves.",
+    "alt": "Enlarge photo of a drugstore owner holding Hari Capsules in front of stocked shelves"
+  },
+  {
+    "file": "hari-drugstore-counter.webp",
+    "caption": "A drugstore owner showing Hari Capsules from behind the counter.",
+    "alt": "Enlarge photo of a drugstore owner showing Hari Capsules from behind the counter"
+  }
+];
+---
+
+<section class="section stockist-section" id="where-to-buy" aria-labelledby="stockist-title">
+  <div class="container stockist-layout">
+    <div class="stockist-intro">
+      <h2 class="section-header__title" id="stockist-title">Find a <span>drugstore</span></h2>
+      <p class="section-lead">
+        We supply partner drugstores in these areas. Ask us for the nearest branch and check
+        whether it has your product in stock.
+      </p>
+      <a class="btn-pill btn-pill--outline" href="tel:+639927013227">Call 0992-701-3227</a>
+    </div>
+
+    <figure class="stockist-map">
+      <img
+        src={imagePath("drugstore-coverage-map.svg")}
+        width="760"
+        height="540"
+        alt="Coverage map linking the Calamba office with Cavite, Laguna, Batangas, and Metro Manila."
+        loading="lazy"
+      />
+      <figcaption>
+        <span class="stockist-map__key">
+          <span>Areas served</span>
+          <span>Calamba office</span>
+        </span>
+        <a href="https://github.com/faeldon/philippines-json-maps#sources-and-license">Map data from NAMRIA and PSA</a>
+      </figcaption>
+    </figure>
+
+    <ul class="stockist-areas" aria-label="Areas with partner drugstores">
+      {areas.map((area) => (
+        <li>
+          <a href={branchInquiry(area)}>
+            <strong>{area}</strong>
+            <span>Email for a branch <span aria-hidden="true">↗</span></span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+
+  <section class="container stockist-gallery" aria-labelledby="hari-stockist-photos">
+    <h3 id="hari-stockist-photos">Hari Capsules at partner drugstores</h3>
+    <ul class="stockist-gallery__photos">
+      {photos.map((photo) => (
+        <li>
+          <button
+            type="button"
+            aria-haspopup="dialog"
+            data-lightbox-img={imagePath(photo.file)}
+            data-lightbox-caption={photo.caption}
+          >
+            <img
+              src={imagePath(photo.file)}
+              width="640"
+              height="800"
+              alt={photo.alt}
+              loading="lazy"
+              decoding="async"
+            />
+          </button>
+        </li>
+      ))}
+    </ul>
+  </section>
+</section>
